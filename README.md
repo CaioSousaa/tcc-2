@@ -4,7 +4,7 @@ Repositório do Trabalho de Conclusão de Curso de Caio Sousa da Rocha (Sistemas
 
 O trabalho compara três metodologias de desenvolvimento assistido por IA (Vibe Coding, Spec-Driven Development e Self-Planning) usando três modelos da família Claude (Haiku 4.5, Sonnet 5.5 e Opus 5.5). A mesma aplicação web full-stack, um gerenciador de tarefas no estilo Kanban com dez requisitos funcionais, foi implementada nove vezes com o Claude Code, uma vez para cada combinação de metodologia e modelo. Todas as execuções partiram do mesmo projeto inicial, do mesmo arquivo de contexto e do mesmo protótipo de interface.
 
-Este repositório guarda todo o material do experimento. O que há em cada pasta e arquivo está descrito abaixo.
+Este repositório guarda os insumos comuns do experimento e o que cada uma das nove execuções produziu. O que há em cada pasta e arquivo está descrito abaixo.
 
 ## Arquivos da raiz
 
@@ -14,7 +14,6 @@ Este repositório guarda todo o material do experimento. O que há em cada pasta
 | [`context.md`](context.md) | Arquivo de contexto comum a todas as execuções: regras da sessão, stack, banco de dados, referência ao protótipo e limites do que o agente podia fazer. |
 | [`RF.md`](RF.md) | Os dez requisitos funcionais (RF01 a RF10) da aplicação Kanban. |
 | [`protoripo.pen`](protoripo.pen) | Protótipo de referência da interface, feito no Pencil. Tem 4 páginas e 6 modais. |
-| [`coleta.md`](coleta.md) | Registro da coleta de dados: grade de execuções, critérios de avaliação e, para cada execução, a auditoria funcional por requisito, a complexidade ciclomática e as notas de fidelidade por tela. Termina com o quadro-resumo consolidado. |
 
 ## Pastas das execuções
 
@@ -37,10 +36,6 @@ Cada metodologia também deixa seus próprios artefatos intermediários:
 - **Vibe Coding** (`VIBECODE-*`): nenhum artefato além do código. O agente recebe o contexto e uma descrição em linguagem natural do que deve ser construído.
 - **SDD** (`SDD-*`): a pasta `docs/` guarda `spec.md` (especificação), `plan.md` (plano técnico) e `tasks.md` (lista de tarefas), gerados nessa ordem antes da implementação.
 - **Self-Planning** (`SELFPLANNING-*`): a pasta `plans/` guarda os planos que o próprio modelo escreveu antes de implementar.
-
-## `avaliacao-externa/`
-
-Dados da avaliação em que três pessoas que não participaram do trabalho deram notas à fidelidade das telas de cada execução ao protótipo. Tem as respostas dos avaliadores, a chave que liga cada código de tela à sua execução, as imagens mostradas no formulário e o script `analise.py`, que recalcula a concordância entre avaliadores e as tabelas. O [`README`](avaliacao-externa/README.md) da pasta explica o procedimento e como reproduzir a análise.
 
 ## Como rodar uma execução
 
